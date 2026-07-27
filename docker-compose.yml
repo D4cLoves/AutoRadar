@@ -1,0 +1,38 @@
+version: '3.8'
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: autoradar-postgres
+    restart: always
+    environment:
+      POSTGRES_DB: autoradar
+      POSTGRES_USER: autoradar
+      POSTGRES_PASSWORD: autoradar_secret_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  dragonfly:
+    image: docker.dragonflydb.io/dragonflydb/dragonfly:latest
+    container_name: autoradar-cache
+    restart: always
+    ports:
+      - "6379:6379"
+    ulimits:
+      memlock: -1
+
+  rabbitmq:
+    image: rabbitmq:3-management-alpine
+    container_name: autoradar-rabbitmq
+    restart: always
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    environment:
+      RABBITMQ_DEFAULT_USER: autoradar
+      RABBITMQ_DEFAULT_PASS: autoradar_secret_password
+
+volumes:
+  postgres_data:

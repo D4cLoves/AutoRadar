@@ -1,0 +1,6 @@
+@AutoRadar.Api_HostAddress = http://localhost:5201
+
+GET {{AutoRadar.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
