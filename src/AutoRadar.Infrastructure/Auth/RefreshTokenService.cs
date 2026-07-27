@@ -1,7 +1,8 @@
 using System.Security.Cryptography;
 using System.Text;
+using AutoRadar.Application.Common.Interfaces;
 
-namespace AutoRadar.Api.Infrastructure.Auth;
+namespace AutoRadar.Infrastructure.Auth;
 
 public class RefreshTokenService : IRefreshTokenService
 {

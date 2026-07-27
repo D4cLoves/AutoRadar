@@ -1,6 +1,6 @@
-using AutoRadar.Api.Common.Result;
+using AutoRadar.Domain.Common.Result;
 
-namespace AutoRadar.Api.Infrastructure.Identity;
+namespace AutoRadar.Application.Common.Interfaces;
 
 public record LoginTokens(string AccessToken, string RefreshToken);
 

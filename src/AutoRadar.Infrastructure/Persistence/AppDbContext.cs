@@ -1,9 +1,9 @@
-using AutoRadar.Api.Domain.Entities;
+using AutoRadar.Domain.Entities;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 
-namespace AutoRadar.Api.Infrastructure.Persistence;
+namespace AutoRadar.Infrastructure.Persistence;
 
 public class AppDbContext : IdentityDbContext<AppUser, IdentityRole<Guid>, Guid>
 {

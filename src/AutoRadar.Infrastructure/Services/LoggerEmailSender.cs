@@ -1,9 +1,7 @@
-namespace AutoRadar.Api.Infrastructure.Services;
+using AutoRadar.Application.Common.Interfaces;
+using Microsoft.Extensions.Logging;
 
-public interface IEmailSender
-{
-    Task SendEmailAsync(string toEmail, string subject, string htmlMessage);
-}
+namespace AutoRadar.Infrastructure.Services;
 
 public class LoggerEmailSender : IEmailSender
 {

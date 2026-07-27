@@ -1,4 +1,4 @@
-namespace AutoRadar.Api.Domain.Settings;
+namespace AutoRadar.Domain.Settings;
 
 public class AuthSettings
 {

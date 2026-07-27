@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 
-namespace AutoRadar.Api.Domain.Entities;
+namespace AutoRadar.Domain.Entities;
 
 public class AppUser : IdentityUser<Guid>
 {

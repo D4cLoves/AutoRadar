@@ -1,4 +1,4 @@
-namespace AutoRadar.Api.Domain.Entities;
+namespace AutoRadar.Domain.Entities;
 
 public class RefreshToken
 {

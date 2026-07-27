@@ -1,4 +1,4 @@
-namespace AutoRadar.Api.Infrastructure.Auth;
+namespace AutoRadar.Application.Common.Interfaces;
 
 public interface IRefreshTokenService
 {

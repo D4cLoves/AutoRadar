@@ -1,6 +1,6 @@
-using AutoRadar.Api.Domain.Settings;
+using AutoRadar.Application.Common.Interfaces;
+using AutoRadar.Domain.Settings;
 using AutoRadar.Api.Features.Auth.Common;
-using AutoRadar.Api.Infrastructure.Identity;
 using FastEndpoints;
 using Microsoft.Extensions.Options;
 

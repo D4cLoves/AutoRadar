@@ -1,5 +1,8 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/AutoRadar.Api/AutoRadar.Api.csproj" />
+    <Project Path="src/AutoRadar.Application/AutoRadar.Application.csproj" />
+    <Project Path="src/AutoRadar.Domain/AutoRadar.Domain.csproj" />
+    <Project Path="src/AutoRadar.Infrastructure/AutoRadar.Infrastructure.csproj" />
   </Folder>
 </Solution>

@@ -1,6 +1,6 @@
-using AutoRadar.Api.Common.Result;
+using AutoRadar.Domain.Common.Result;
 
-namespace AutoRadar.Api.Domain.Errors;
+namespace AutoRadar.Domain.Errors;
 
 public static class AuthErrors
 {

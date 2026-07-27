@@ -1,10 +1,11 @@
 using System.Text;
-using AutoRadar.Api.Domain.Entities;
-using AutoRadar.Api.Domain.Settings;
-using AutoRadar.Api.Infrastructure.Auth;
-using AutoRadar.Api.Infrastructure.Identity;
-using AutoRadar.Api.Infrastructure.Persistence;
-using AutoRadar.Api.Infrastructure.Services;
+using AutoRadar.Application.Common.Interfaces;
+using AutoRadar.Domain.Entities;
+using AutoRadar.Domain.Settings;
+using AutoRadar.Infrastructure.Auth;
+using AutoRadar.Infrastructure.Identity;
+using AutoRadar.Infrastructure.Persistence;
+using AutoRadar.Infrastructure.Services;
 using FastEndpoints;
 using FastEndpoints.Swagger;
 using Microsoft.AspNetCore.Authentication.JwtBearer;

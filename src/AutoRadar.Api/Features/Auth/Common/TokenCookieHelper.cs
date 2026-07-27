@@ -1,4 +1,4 @@
-using AutoRadar.Api.Domain.Settings;
+using AutoRadar.Domain.Settings;
 
 namespace AutoRadar.Api.Features.Auth.Common;
 

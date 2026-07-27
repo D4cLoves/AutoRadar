@@ -1,4 +1,4 @@
-namespace AutoRadar.Api.Common.Result;
+namespace AutoRadar.Domain.Common.Result;
 
 public enum ErrorType
 {

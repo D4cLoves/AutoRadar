@@ -1,11 +1,12 @@
 using System.Security.Claims;
 using System.Text;
-using AutoRadar.Api.Domain.Settings;
+using AutoRadar.Application.Common.Interfaces;
+using AutoRadar.Domain.Settings;
 using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.JsonWebTokens;
 using Microsoft.IdentityModel.Tokens;
 
-namespace AutoRadar.Api.Infrastructure.Auth;
+namespace AutoRadar.Infrastructure.Auth;
 
 public class JwtTokenService : IJwtTokenService
 {

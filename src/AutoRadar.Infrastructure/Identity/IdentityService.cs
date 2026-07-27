@@ -1,18 +1,18 @@
 using System.Security.Cryptography;
 using System.Text;
-using AutoRadar.Api.Common.Result;
-using AutoRadar.Api.Domain.Entities;
-using AutoRadar.Api.Domain.Errors;
-using AutoRadar.Api.Domain.Settings;
-using AutoRadar.Api.Infrastructure.Auth;
-using AutoRadar.Api.Infrastructure.Persistence;
-using AutoRadar.Api.Infrastructure.Services;
+using AutoRadar.Application.Common.Interfaces;
+using AutoRadar.Domain.Common.Result;
+using AutoRadar.Domain.Entities;
+using AutoRadar.Domain.Errors;
+using AutoRadar.Domain.Settings;
+using AutoRadar.Infrastructure.Persistence;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Caching.Distributed;
+using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Options;
 
-namespace AutoRadar.Api.Infrastructure.Identity;
+namespace AutoRadar.Infrastructure.Identity;
 
 public class IdentityService : IIdentityService
 {
@@ -529,7 +529,7 @@ public class IdentityService : IIdentityService
             }
             catch
             {
-                // Silence or log background email error
+                // Background email error log
             }
         });
     }

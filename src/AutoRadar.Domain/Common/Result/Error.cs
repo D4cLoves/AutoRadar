@@ -1,4 +1,4 @@
-namespace AutoRadar.Api.Common.Result;
+namespace AutoRadar.Domain.Common.Result;
 
 public record Error(string Code, string Description, ErrorType Type)
 {

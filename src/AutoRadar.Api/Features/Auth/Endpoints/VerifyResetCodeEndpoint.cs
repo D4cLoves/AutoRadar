@@ -1,4 +1,4 @@
-using AutoRadar.Api.Infrastructure.Identity;
+using AutoRadar.Application.Common.Interfaces;
 using FastEndpoints;
 
 namespace AutoRadar.Api.Features.Auth.Endpoints;
