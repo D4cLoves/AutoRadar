@@ -21,11 +21,12 @@ var app = builder.Build();
 app.UseFastEndpoints()
    .UseSwaggerGen();
 
-// Scalar API Reference — ультрасовременная документация и клиенты тестирования вместо Swagger UI
+// Scalar API Reference (настроен путь к спецификации FastEndpoints: /swagger/{documentName}/swagger.json)
 app.MapScalarApiReference(options =>
 {
     options.WithTitle("AutoRadar Core API")
            .WithTheme(ScalarTheme.Purple)
+           .WithOpenApiRoutePattern("/swagger/{documentName}/swagger.json")
            .WithDefaultHttpClient(ScalarTarget.CSharp, ScalarClient.HttpClient);
 });
 
